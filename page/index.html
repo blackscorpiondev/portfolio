@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio - mohamed diouf</title>
+</head>
+
+<body>
+                         <!-- Menu de navigation -->
+    <header id="home"> 
+        <nav>
+            <a href="#Acccueil">Accueil</a>
+            <a href="#À propos">À propos</a>
+            <a href="#projets">Travail</a>
+            <a href="#resume">CV</a>
+            <a href="#contact">Contact</a>
+        </nav>       
+    </header>
+
+    <main>
+                         <!-- Section Accueil -->
+        <section id="Accueil">
+            <div>
+                <h1>Portfolio de mohamed diouf</h1>
+                <img src="C:\Users\metzo\Desktop\GOMYCODE\html\portfolio\image\moi.png" alt="#">
+            </div>
+        </section>
+                        <!-- Section À propos -->
+        <section id="À propos">
+            <h2>À propos de moi</h2>
+            <p>Bonjour ! Je suis un jeune passionné par le codage, toujours curieux d'explorer de nouvelles technologies et de relever des défis créatifs.<br> Autodidacte et motivé, j'aime transformer des idées en projets concrets, que ce soit à travers le développement web,<br> la programmation d'applications ou la résolution de problèmes complexes.<br> Mon objectif: apprendre en continu, collaborer avec d'autres passionnés, et contribuer à des solutions innovantes qui font la différence.<br> 
+               Ce portfolio est un exemple purement HTML.</p>
+        </section>
+                        <!-- Section Projets -->
+        <section id="projets">
+            <h2>Mes Projets</h2>
+                <p>Voici quelques projets sur lesquels j'ai travaillé :</p>
+            <table border="1">
+                <tr>
+                    <th>Nom du projet</th>
+                    <th>Description</th>
+                    <th>Technologies utilisées</th>
+                </tr>
+                <tr>
+                    <td>Projet 1</td>
+                    <td>creer une page web portfolio</td>
+                    <td>HTML</td>
+                </tr>
+                <tr>
+                    <td>Projet 2</td>
+                    <td>creer une page web d'un menu de restaurant </td>
+                    <td>HTML</td>
+                </tr>
+            </table>
+        </section>
+                        <!--section cv-->
+        <section id="resume">
+            <div>
+                <h2>Mon CV</h2>
+                <p>Vous pouvez télécharger mon CV complet en format PDF ci-dessous, ou consulter un bref aperçu de mes expériences.</p>
+                <a href="C:\Users\metzo\Desktop\GOMYCODE\html\portfolio\document\CV-Mohamed-DIOUF.pdf" download>Télécharger mon CV (PDF)</a>
+            </div>
+
+            <div>   
+                <h3>Expériences Clés</h3>
+                    <ul>
+                        <li><strong>apprenant developpeur logiciel </strong> GOMYCODE (octoble 2025 - Présent)</li>
+                        <li><strong>initiation à HTML et CSS </strong> chez senegal academy saint-louis (décembre 2019)</li>
+                    </ul>
+            </div> 
+        </section>
+                    <!--section contact-->
+        <section id="contact">
+            <div class="text">
+                <h2>Contactez-moi</h2>
+                <p>Laissez-moi un message via le formulaire ci-dessous.</p>
+            </div>
+            <div class="form">
+                <form action="#" method="POST">
+                    <div>
+                        <label for="name">Nom :</label>
+                        <input type="text" id="name" name="user_name" required>
+                    </div>
+
+                    <div>
+                        <label for="email">Votre E-mail :</label>
+                        <input type="email" id="email" name="user_email" required>
+                    </div>
+
+                    <div>
+                        <label for="message">Votre Message :</label>
+                        <textarea id="message" name="user_message" rows="5" cols="40"></textarea>
+                    </div>
+
+                    <div>
+                        <button type="submit">Envoyer</button>
+                    </div>    
+                </form>
+            </div>
+        </section>
+
+    </main>
+    <footer>
+        <p>&copy; 2025 mohamed diouf. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>
